@@ -1,0 +1,1 @@
+Na temelju članka 26. Ustava Hercegbosanske županije ("Narodne novine HBŽ", broj: 3/96) i članka 99. Poslovnika Skupštine Hercegbosanske županije ("Narodne novine HBŽ", broj: 8/03 ) Skupština Hercegbosanske županije na sjednici održanoj dana, 26. rujna 2003.godine donosi
