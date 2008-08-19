@@ -1,0 +1,1 @@
+Temeljem članka 4. Ustava F BiH ("Službene novine F BiH", broj: 1/94) te članka 15. i 26. Ustava Hercegbosanske županije ("Narodne novine HBŽ", broj: 3/96, 9/00, 9/04) i članka 98. Poslovnika Skupštine HBŽ ("Narodne novine HBŽ", broj: 8/03, 14/03, 1/04, 6/05 i 11/06) Skupština HBŽ na sjednici održanoj dana, 23. srpnja 2008. godine donosi
