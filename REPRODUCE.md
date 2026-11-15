@@ -63,3 +63,6 @@ Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
+## Layout change (2026-11-15)
+
+The first build's 48 act folders moved from the top of the repository into zakon/<year>/sn<issue>-<act number>/ (the layout the refresh build script already uses; year and issue of the Narodne novine Hercegbosanske županije), by one commit that changes no law text. `data/paths.json` maps every act id to its folder.
